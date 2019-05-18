@@ -4,4 +4,4 @@
 - [錯聴](acoustic_illusion)
 
 ## note(講演会などのメモ)
-- [池谷脳AI融合プロジェクト](ikegaya_brain_ai)
+- [池谷脳AI融合プロジェクトキックオフMTG](ikegaya_brain_ai)
