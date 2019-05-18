@@ -36,10 +36,10 @@ RとLの識別
 
 以上のことによって、専門家など一部の人しかわからない能力を移植できる
 
-
 - [Fear reduction without fear through reinforcement of neural activity that bypasses conscious exposure](https://www.nature.com/articles/s41562-016-0006)
+- 人の夢を解析...[Neural Decoding of Visual Imagery During Sleep](https://science.sciencemag.org/content/340/6132/639)
 
-人の好みを帰る
+人の好みを変える(論文調べられなかった)
 
 - 人工知能で脳を読み解いて代理発話...[]()
 - ネズミの脳活動で、自己位置推定&予測...[Hippocampal place-cell sequences depict future paths to remembered goals](https://www.nature.com/articles/nature12112)
