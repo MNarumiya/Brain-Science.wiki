@@ -105,7 +105,7 @@ VRこそ、老眼に優しい...VRはピントが固定されてることが問�
 
 **情報環境で、能力はどう変わるか**
 
-"Cyborgs and Space"(1960)  
+["Cyborgs and Space"(1960)](http://cyberneticzoo.com/wp-content/uploads/2012/01/cyborgs-Astronautics-sep1960.pdf)   
 -> 宇宙はいってないけど、サイバースペース(現実とも宇宙とも違う場所)(ネット)にいける  
 -> デジタルサイボーグ
 
