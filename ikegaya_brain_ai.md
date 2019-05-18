@@ -23,5 +23,37 @@
 3. インターネット脳
 4. 脳脳融合...脳と脳の融合
 
+## 例
+### ネズミにスペイン語を聞き分けさせる
 
- 
+#### 先行研究
+RとLの識別  
+人によってRLの聞き分けできないけど、鼓膜の形は絶対違う。しかし、脳活動(MMN)の差は少ない。  
+そこで、MMNを大きく可視化させると、改善する。
+
+絶対音感
+
+以上のことによって、専門家など一部の人しかわからない能力を移植できる
+
+
+- [Fear reduction without fear through reinforcement of neural activity that bypasses conscious exposure](https://www.nature.com/articles/s41562-016-0006)
+
+人の好みを帰る
+
+- 人工知能で脳を読み解いて代理発話...[]()
+- ネズミの脳活動で、自己位置推定&予測...[Hippocampal place-cell sequences depict future paths to remembered goals](https://www.nature.com/articles/nature12112)
+
+
+## 提案
+- ネズミが脳からインターネット検索する
+- ネズミがルーム照明をIoTする...照明を脳でつけたり消したりする
+
+### コンセプト
+脳<->環境の相互作用のなkで
+
+
+### 次の話
+哺乳類は地磁気を感知できるか？  
+-> それを利用して動くのは難しい  
+-> だからコンパスができた  
+-> スマートフォンの地磁気センサをマウスの脳に埋めてみた
